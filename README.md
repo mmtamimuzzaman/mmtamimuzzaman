@@ -15,13 +15,12 @@ Intelligent Systems & Data Science • East West University, Dhaka
 
 ## About
 
-I am a final-year CSE undergraduate at East West University, majoring in Intelligent Systems & Data Science. I hold the university's Medha Lalon Scholarship (100% merit) and work as a Teaching Assistant for undergraduate CSE labs.
+I am a final-year CSE undergraduate at East West University, majoring in Intelligent Systems & Data Science. I work as a Teaching Assistant for undergraduate CSE labs.
 
 My direction is backend engineering with applied machine learning — software systems that use AI in production, rather than models that stay in notebooks. I prefer a few systems built properly over many demos.
 
 ## Current work
 
-- **Research (ongoing):** photo-based PM2.5 estimation — testing how well image models generalise to locations they have never seen, and documenting where they fail. This is both my machine-learning course project and a paper in preparation.
 - **Engineering practice:** working through the fundamentals deliberately — data structures and algorithms, database systems, and clean Python — toward production-grade backend work.
 
 ## Selected work
