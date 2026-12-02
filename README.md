@@ -15,7 +15,7 @@ Intelligent Systems & Data Science • East West University, Dhaka
 
 ## About
 
-I am a final-year CSE undergraduate at East West University, majoring in Intelligent Systems & Data Science. I work as a Teaching Assistant for undergraduate CSE labs.
+I am a final-year CSE undergraduate at East West University, majoring in Intelligent Systems & Data Science. I work as a Teaching Assistant for undergraduate CSE courses.
 
 My direction is AI engineering and backend engineering: building software systems that use AI in production, rather than models that stay in notebooks. I prefer a few systems built properly over many demos.
 
