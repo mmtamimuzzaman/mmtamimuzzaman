@@ -2,7 +2,7 @@
 
 # M. M Tamim Uz Zaman
 
-Computer Science & Engineering Undergraduate
+Computer Science & Engineering Undergraduate<br>
 Intelligent Systems & Data Science • East West University, Dhaka
 
 [![Email](https://img.shields.io/badge/Email-Contact-333333?style=flat-square&logo=gmail&logoColor=white)](mailto:mmtamimuzzaman@gmail.com)
@@ -17,15 +17,15 @@ Intelligent Systems & Data Science • East West University, Dhaka
 
 I am a final-year CSE undergraduate at East West University, majoring in Intelligent Systems & Data Science. I work as a Teaching Assistant for undergraduate CSE labs.
 
-My direction is backend engineering with applied machine learning — software systems that use AI in production, rather than models that stay in notebooks. I prefer a few systems built properly over many demos.
+My direction is AI engineering and backend engineering: building software systems that use AI in production, rather than models that stay in notebooks. I prefer a few systems built properly over many demos.
 
 ## Current work
 
-- **Engineering practice:** working through the fundamentals deliberately — data structures and algorithms, database systems, and clean Python — toward production-grade backend work.
+- **Engineering practice:** working through the fundamentals deliberately: data structures and algorithms, database systems, and clean Python, toward production-grade backend work.
 
 ## Selected work
 
-- **[NeuroOrder](https://github.com/mmtamimuzzaman/neuroorder-project)** — a Connect Four AI examining how move ordering changes the efficiency of alpha-beta pruning.
+- **[NeuroOrder](https://github.com/mmtamimuzzaman/neuroorder-project)**: a Connect Four AI examining how move ordering changes the efficiency of alpha-beta pruning.
 - The remaining repositories are coursework and practice: algorithms, SQL, Java and Python exercises from my degree.
 
 ## Languages and tools
@@ -34,7 +34,7 @@ Python · Java · C++ · SQL · Git & GitHub
 
 ## Interests
 
-Machine learning systems and their behaviour outside the lab — distribution shift, honest evaluation, failure analysis. Backend architecture. Teaching: assisting in the labs has been one of the most instructive parts of my degree.
+Machine learning systems and their behaviour outside the lab: distribution shift, honest evaluation, failure analysis. Backend architecture. Teaching: assisting in the labs has been one of the most instructive parts of my degree.
 
 I also think best while it rains. Dhaka's monsoon is my favourite season.
 
